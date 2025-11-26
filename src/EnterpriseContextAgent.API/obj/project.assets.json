@@ -690,6 +690,23 @@
           }
         }
       },
+      "Microsoft.SemanticKernel.Connectors.Google/1.67.1-alpha": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.SemanticKernel.Abstractions": "1.67.1",
+          "Microsoft.SemanticKernel.Core": "1.67.1"
+        },
+        "compile": {
+          "lib/net8.0/Microsoft.SemanticKernel.Connectors.Google.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.SemanticKernel.Connectors.Google.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.SemanticKernel.Connectors.OpenAI/1.67.1": {
         "type": "package",
         "dependencies": {
@@ -1084,7 +1101,7 @@
           "EnterpriseContextAgent.Core": "1.0.0",
           "Microsoft.Extensions.Configuration.Abstractions": "10.0.0",
           "Microsoft.SemanticKernel": "1.67.1",
-          "Microsoft.SemanticKernel.Connectors.OpenAI": "1.67.1",
+          "Microsoft.SemanticKernel.Connectors.Google": "1.67.1-alpha",
           "Microsoft.SemanticKernel.Connectors.Qdrant": "1.67.1-preview",
           "Microsoft.SemanticKernel.Planners.Handlebars": "1.47.0-preview",
           "Microsoft.SemanticKernel.Plugins.Core": "1.67.1-preview",
@@ -2386,6 +2403,23 @@
         "lib/netstandard2.0/Microsoft.SemanticKernel.Connectors.AzureOpenAI.xml",
         "microsoft.semantickernel.connectors.azureopenai.1.67.1.nupkg.sha512",
         "microsoft.semantickernel.connectors.azureopenai.nuspec"
+      ]
+    },
+    "Microsoft.SemanticKernel.Connectors.Google/1.67.1-alpha": {
+      "sha512": "hGbJ/YtdvFBN6NO9n/s5Olit2jV3coZpkSuNp4BHCMO6VXkOtCaO3Kf417ztywMXltdax0FHSi9EEp21nXa9hw==",
+      "type": "package",
+      "path": "microsoft.semantickernel.connectors.google/1.67.1-alpha",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "NUGET.md",
+        "icon.png",
+        "lib/net8.0/Microsoft.SemanticKernel.Connectors.Google.dll",
+        "lib/net8.0/Microsoft.SemanticKernel.Connectors.Google.xml",
+        "lib/netstandard2.0/Microsoft.SemanticKernel.Connectors.Google.dll",
+        "lib/netstandard2.0/Microsoft.SemanticKernel.Connectors.Google.xml",
+        "microsoft.semantickernel.connectors.google.1.67.1-alpha.nupkg.sha512",
+        "microsoft.semantickernel.connectors.google.nuspec"
       ]
     },
     "Microsoft.SemanticKernel.Connectors.OpenAI/1.67.1": {

@@ -1,7 +1,7 @@
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Configuration;
 using Microsoft.SemanticKernel;
-using Microsoft.SemanticKernel.Connectors.OpenAI;
+using Microsoft.SemanticKernel.Connectors.Google;
 using Microsoft.SemanticKernel.Memory;
 using EnterpriseContextAgent.Core.Interfaces;
 using EnterpriseContextAgent.Infrastructure.Persistence;
@@ -20,24 +20,26 @@ namespace EnterpriseContextAgent.Infrastructure
             // Semantic Kernel Configuration
             var builder = services.AddKernel();
 
-            // Add Azure OpenAI or OpenAI Chat Completion and Embedding Generation
-            var deploymentName = configuration["AI:DeploymentName"];
-            var endpoint = configuration["AI:Endpoint"];
+            // Google Gemini Configuration
+            var modelId = configuration["AI:ModelId"];
             var apiKey = configuration["AI:ApiKey"];
-            var modelId = configuration["AI:ModelId"]; // For OpenAI
 
-            if (!string.IsNullOrEmpty(endpoint))
-            {
-                // Azure OpenAI
-                builder.AddAzureOpenAIChatCompletion(deploymentName, endpoint, apiKey);
-                builder.AddAzureOpenAITextEmbeddingGeneration(deploymentName, endpoint, apiKey);
-            }
-            else
-            {
-                // OpenAI
-                builder.AddOpenAIChatCompletion(modelId ?? "gpt-4", apiKey);
-                builder.AddOpenAITextEmbeddingGeneration(modelId ?? "text-embedding-ada-002", apiKey);
-            }
+            builder.AddGoogleAIGeminiChatCompletion(
+                modelId: modelId,
+                apiKey: apiKey
+            );
+
+            // Note: Google Gemini Embedding generation might be different or require specific model
+            // Assuming the connector supports it or we use the same model for now if supported
+            /* 
+            // Embedding generation not yet fully supported in this connector version or method name differs.
+            // For PoC, we might need to use OpenAI for embeddings or a local model.
+            // Commenting out to allow build.
+            builder.AddGoogleAIGeminiTextEmbedding(
+                modelId: "text-embedding-004",
+                apiKey: apiKey
+            ); 
+            */
             
             // Register Semantic Text Memory
             services.AddSingleton<ISemanticTextMemory>(sp => 

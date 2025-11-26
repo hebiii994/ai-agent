@@ -89,3 +89,5 @@ C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net8.0\EnterpriseContextAgent.API.pdb
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net8.0\EnterpriseContextAgent.API.genruntimeconfig.cache
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net8.0\ref\EnterpriseContextAgent.API.dll
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\bin\Debug\net8.0\Microsoft.SemanticKernel.Connectors.Google.dll
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net8.0\EnterpriseContextAgent.API.sourcelink.json

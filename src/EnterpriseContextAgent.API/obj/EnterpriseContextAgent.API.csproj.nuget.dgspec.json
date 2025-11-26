@@ -286,9 +286,9 @@
               "target": "Package",
               "version": "[1.67.1, )"
             },
-            "Microsoft.SemanticKernel.Connectors.OpenAI": {
+            "Microsoft.SemanticKernel.Connectors.Google": {
               "target": "Package",
-              "version": "[1.67.1, )"
+              "version": "[1.67.1-alpha, )"
             },
             "Microsoft.SemanticKernel.Connectors.Qdrant": {
               "target": "Package",

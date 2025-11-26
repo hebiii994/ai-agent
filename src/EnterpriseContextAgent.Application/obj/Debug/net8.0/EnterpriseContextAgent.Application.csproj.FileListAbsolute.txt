@@ -13,3 +13,4 @@ C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\D
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\refint\EnterpriseContextAgent.Application.dll
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\EnterpriseContextAgent.Application.pdb
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\ref\EnterpriseContextAgent.Application.dll
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\EnterpriseContextAgent.Application.sourcelink.json

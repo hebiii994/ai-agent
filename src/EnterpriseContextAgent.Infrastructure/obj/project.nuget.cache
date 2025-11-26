@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "gBylv+yEsb8=",
+  "dgSpecHash": "BDEXyCBa3eQ=",
   "success": true,
   "projectFilePath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Infrastructure\\EnterpriseContextAgent.Infrastructure.csproj",
   "expectedPackageFiles": [
@@ -44,6 +44,7 @@
     "C:\\Users\\snake\\.nuget\\packages\\microsoft.semantickernel\\1.67.1\\microsoft.semantickernel.1.67.1.nupkg.sha512",
     "C:\\Users\\snake\\.nuget\\packages\\microsoft.semantickernel.abstractions\\1.67.1\\microsoft.semantickernel.abstractions.1.67.1.nupkg.sha512",
     "C:\\Users\\snake\\.nuget\\packages\\microsoft.semantickernel.connectors.azureopenai\\1.67.1\\microsoft.semantickernel.connectors.azureopenai.1.67.1.nupkg.sha512",
+    "C:\\Users\\snake\\.nuget\\packages\\microsoft.semantickernel.connectors.google\\1.67.1-alpha\\microsoft.semantickernel.connectors.google.1.67.1-alpha.nupkg.sha512",
     "C:\\Users\\snake\\.nuget\\packages\\microsoft.semantickernel.connectors.openai\\1.67.1\\microsoft.semantickernel.connectors.openai.1.67.1.nupkg.sha512",
     "C:\\Users\\snake\\.nuget\\packages\\microsoft.semantickernel.connectors.qdrant\\1.67.1-preview\\microsoft.semantickernel.connectors.qdrant.1.67.1-preview.nupkg.sha512",
     "C:\\Users\\snake\\.nuget\\packages\\microsoft.semantickernel.core\\1.67.1\\microsoft.semantickernel.core.1.67.1.nupkg.sha512",

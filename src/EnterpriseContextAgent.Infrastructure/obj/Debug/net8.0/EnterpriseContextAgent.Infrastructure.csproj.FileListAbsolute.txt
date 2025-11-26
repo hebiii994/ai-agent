@@ -15,3 +15,4 @@ C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\ob
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\refint\EnterpriseContextAgent.Infrastructure.dll
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\EnterpriseContextAgent.Infrastructure.pdb
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\ref\EnterpriseContextAgent.Infrastructure.dll
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\EnterpriseContextAgent.Infrastructure.sourcelink.json
