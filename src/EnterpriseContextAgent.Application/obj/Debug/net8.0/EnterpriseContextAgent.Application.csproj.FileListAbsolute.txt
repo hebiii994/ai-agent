@@ -1,0 +1,15 @@
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\bin\Debug\net8.0\EnterpriseContextAgent.Application.deps.json
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\bin\Debug\net8.0\EnterpriseContextAgent.Application.dll
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\bin\Debug\net8.0\EnterpriseContextAgent.Application.pdb
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\bin\Debug\net8.0\EnterpriseContextAgent.Core.dll
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\bin\Debug\net8.0\EnterpriseContextAgent.Core.pdb
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\EnterpriseContextAgent.Application.csproj.AssemblyReference.cache
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\EnterpriseContextAgent.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\EnterpriseContextAgent.Application.AssemblyInfoInputs.cache
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\EnterpriseContextAgent.Application.AssemblyInfo.cs
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\EnterpriseContextAgent.Application.csproj.CoreCompileInputs.cache
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\Enterpri.6D62375B.Up2Date
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\EnterpriseContextAgent.Application.dll
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\refint\EnterpriseContextAgent.Application.dll
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\EnterpriseContextAgent.Application.pdb
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Application\obj\Debug\net8.0\ref\EnterpriseContextAgent.Application.dll

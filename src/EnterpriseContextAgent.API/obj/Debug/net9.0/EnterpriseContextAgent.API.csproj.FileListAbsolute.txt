@@ -1,0 +1,8 @@
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net9.0\EnterpriseContextAgent.API.csproj.AssemblyReference.cache
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net9.0\EnterpriseContextAgent.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net9.0\EnterpriseContextAgent.API.AssemblyInfoInputs.cache
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net9.0\EnterpriseContextAgent.API.AssemblyInfo.cs
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net9.0\EnterpriseContextAgent.API.csproj.CoreCompileInputs.cache
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net9.0\EnterpriseContextAgent.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.API\obj\Debug\net9.0\EnterpriseContextAgent.API.MvcApplicationPartsAssemblyInfo.cache

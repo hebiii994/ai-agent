@@ -1,0 +1,331 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.API\\EnterpriseContextAgent.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.API\\EnterpriseContextAgent.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.API\\EnterpriseContextAgent.API.csproj",
+        "projectName": "EnterpriseContextAgent.API",
+        "projectPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.API\\EnterpriseContextAgent.API.csproj",
+        "packagesPath": "C:\\Users\\snake\\.nuget\\packages\\",
+        "outputPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\snake\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Application\\EnterpriseContextAgent.Application.csproj": {
+                "projectPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Application\\EnterpriseContextAgent.Application.csproj"
+              },
+              "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Infrastructure\\EnterpriseContextAgent.Infrastructure.csproj": {
+                "projectPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Infrastructure\\EnterpriseContextAgent.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Application\\EnterpriseContextAgent.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Application\\EnterpriseContextAgent.Application.csproj",
+        "projectName": "EnterpriseContextAgent.Application",
+        "projectPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Application\\EnterpriseContextAgent.Application.csproj",
+        "packagesPath": "C:\\Users\\snake\\.nuget\\packages\\",
+        "outputPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\snake\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Core\\EnterpriseContextAgent.Core.csproj": {
+                "projectPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Core\\EnterpriseContextAgent.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Core\\EnterpriseContextAgent.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Core\\EnterpriseContextAgent.Core.csproj",
+        "projectName": "EnterpriseContextAgent.Core",
+        "projectPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Core\\EnterpriseContextAgent.Core.csproj",
+        "packagesPath": "C:\\Users\\snake\\.nuget\\packages\\",
+        "outputPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\snake\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Infrastructure\\EnterpriseContextAgent.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Infrastructure\\EnterpriseContextAgent.Infrastructure.csproj",
+        "projectName": "EnterpriseContextAgent.Infrastructure",
+        "projectPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Infrastructure\\EnterpriseContextAgent.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\snake\\.nuget\\packages\\",
+        "outputPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\snake\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Application\\EnterpriseContextAgent.Application.csproj": {
+                "projectPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Application\\EnterpriseContextAgent.Application.csproj"
+              },
+              "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Core\\EnterpriseContextAgent.Core.csproj": {
+                "projectPath": "C:\\Project\\DocumentIngestionService\\src\\EnterpriseContextAgent.Core\\EnterpriseContextAgent.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            },
+            "Microsoft.SemanticKernel": {
+              "target": "Package",
+              "version": "[1.67.1, )"
+            },
+            "Microsoft.SemanticKernel.Connectors.OpenAI": {
+              "target": "Package",
+              "version": "[1.67.1, )"
+            },
+            "Microsoft.SemanticKernel.Connectors.Qdrant": {
+              "target": "Package",
+              "version": "[1.67.1-preview, )"
+            },
+            "Microsoft.SemanticKernel.Planners.Handlebars": {
+              "target": "Package",
+              "version": "[1.47.0-preview, )"
+            },
+            "Microsoft.SemanticKernel.Plugins.Core": {
+              "target": "Package",
+              "version": "[1.67.1-preview, )"
+            },
+            "Microsoft.SemanticKernel.Plugins.Memory": {
+              "target": "Package",
+              "version": "[1.67.1-alpha, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
