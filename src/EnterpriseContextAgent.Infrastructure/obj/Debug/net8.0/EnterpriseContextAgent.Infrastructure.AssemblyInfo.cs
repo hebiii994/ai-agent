@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EnterpriseContextAgent.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b747b2df6b74e17f892eef74783a2f39866382ad")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ec03f4a5fece36dbe2b7e593bd63c7944a2f31f")]
 [assembly: System.Reflection.AssemblyProductAttribute("EnterpriseContextAgent.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EnterpriseContextAgent.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

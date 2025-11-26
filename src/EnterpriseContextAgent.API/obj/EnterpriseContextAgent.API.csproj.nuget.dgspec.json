@@ -282,7 +282,15 @@
               "target": "Package",
               "version": "[10.0.0, )"
             },
+            "Microsoft.Extensions.Http.Polly": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            },
             "Microsoft.SemanticKernel": {
+              "target": "Package",
+              "version": "[1.67.1, )"
+            },
+            "Microsoft.SemanticKernel.Abstractions": {
               "target": "Package",
               "version": "[1.67.1, )"
             },
@@ -294,7 +302,7 @@
               "target": "Package",
               "version": "[1.67.1-preview, )"
             },
-            "Microsoft.SemanticKernel.Planners.Handlebars": {
+            "Microsoft.SemanticKernel.Planners.OpenAI": {
               "target": "Package",
               "version": "[1.47.0-preview, )"
             },

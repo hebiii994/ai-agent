@@ -5,8 +5,8 @@ C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\ne
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\net8.0\EnterpriseContextAgent.Core.AssemblyInfoInputs.cache
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\net8.0\EnterpriseContextAgent.Core.AssemblyInfo.cs
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\net8.0\EnterpriseContextAgent.Core.csproj.CoreCompileInputs.cache
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\net8.0\EnterpriseContextAgent.Core.sourcelink.json
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\net8.0\EnterpriseContextAgent.Core.dll
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\net8.0\refint\EnterpriseContextAgent.Core.dll
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\net8.0\EnterpriseContextAgent.Core.pdb
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\net8.0\ref\EnterpriseContextAgent.Core.dll
-C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Core\obj\Debug\net8.0\EnterpriseContextAgent.Core.sourcelink.json

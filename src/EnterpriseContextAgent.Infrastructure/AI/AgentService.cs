@@ -3,9 +3,6 @@ using System.IO;
 using System.Threading.Tasks;
 using EnterpriseContextAgent.Core.Interfaces;
 using Microsoft.SemanticKernel;
-using Microsoft.SemanticKernel.Planning.Handlebars;
-using Microsoft.SemanticKernel;
-using Microsoft.SemanticKernel.Planning.Handlebars;
 
 namespace EnterpriseContextAgent.Infrastructure.AI
 {
@@ -26,15 +23,17 @@ namespace EnterpriseContextAgent.Infrastructure.AI
         public async Task<string> ExecuteGoalAsync(string goal)
         {
             // Create Planner
-            var planner = new HandlebarsPlanner(new HandlebarsPlannerOptions() { AllowLoops = true });
-
-            // Create Plan
-            var plan = await planner.CreatePlanAsync(_kernel, goal);
+            var config = new Microsoft.SemanticKernel.Planning.FunctionCallingStepwisePlannerOptions
+            {
+                MaxIterations = 15,
+                MaxTokens = 4000
+            };
+            var planner = new Microsoft.SemanticKernel.Planning.FunctionCallingStepwisePlanner(config);
 
             // Execute Plan
-            var result = await plan.InvokeAsync(_kernel);
+            var result = await planner.ExecuteAsync(_kernel, goal);
 
-            return result;
+            return result.FinalAnswer;
         }
     }
 

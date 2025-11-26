@@ -2,6 +2,9 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Configuration;
 using Microsoft.SemanticKernel;
 using Microsoft.SemanticKernel.Connectors.Google;
+using Microsoft.SemanticKernel.ChatCompletion;
+using Polly;
+using Polly.Extensions.Http;
 using Microsoft.SemanticKernel.Memory;
 using EnterpriseContextAgent.Core.Interfaces;
 using EnterpriseContextAgent.Infrastructure.Persistence;
@@ -24,22 +27,33 @@ namespace EnterpriseContextAgent.Infrastructure
             var modelId = configuration["AI:ModelId"];
             var apiKey = configuration["AI:ApiKey"];
 
-            builder.AddGoogleAIGeminiChatCompletion(
-                modelId: modelId,
-                apiKey: apiKey
-            );
+            // Configure Polly Policy
+            var retryPolicy = Polly.Extensions.Http.HttpPolicyExtensions
+                .HandleTransientHttpError()
+                .OrResult(msg => msg.StatusCode == System.Net.HttpStatusCode.TooManyRequests)
+                .WaitAndRetryAsync(3, retryAttempt => TimeSpan.FromSeconds(Math.Pow(2, retryAttempt)));
 
-            // Note: Google Gemini Embedding generation might be different or require specific model
-            // Assuming the connector supports it or we use the same model for now if supported
-            /* 
-            // Embedding generation not yet fully supported in this connector version or method name differs.
-            // For PoC, we might need to use OpenAI for embeddings or a local model.
-            // Commenting out to allow build.
-            builder.AddGoogleAIGeminiTextEmbedding(
-                modelId: "text-embedding-004",
-                apiKey: apiKey
-            ); 
-            */
+            services.AddHttpClient("GeminiClient")
+                .AddPolicyHandler(retryPolicy);
+
+            // Register Chat Completion Service manually to use the HttpClient
+            builder.Services.AddSingleton<IChatCompletionService>(sp =>
+            {
+                var httpClient = sp.GetRequiredService<IHttpClientFactory>().CreateClient("GeminiClient");
+                return new GoogleAIGeminiChatCompletionService(
+                    modelId: modelId,
+                    apiKey: apiKey,
+                    apiVersion: GoogleAIVersion.V1_Beta,
+                    httpClient: httpClient
+                );
+            });
+
+            builder.Services.AddSingleton<Microsoft.SemanticKernel.Embeddings.ITextEmbeddingGenerationService>(sp =>
+                new EnterpriseContextAgent.Infrastructure.AI.GoogleGeminiEmbeddingService(
+                    modelId: "embedding-001",
+                    apiKey: apiKey,
+                    httpClient: sp.GetRequiredService<IHttpClientFactory>().CreateClient("GeminiClient")
+                ));
             
             // Register Semantic Text Memory
             services.AddSingleton<ISemanticTextMemory>(sp => 

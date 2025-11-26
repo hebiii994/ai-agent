@@ -10,9 +10,9 @@ C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\ob
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\EnterpriseContextAgent.Infrastructure.AssemblyInfoInputs.cache
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\EnterpriseContextAgent.Infrastructure.AssemblyInfo.cs
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\EnterpriseContextAgent.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\EnterpriseContextAgent.Infrastructure.sourcelink.json
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\Enterpri.858663D4.Up2Date
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\EnterpriseContextAgent.Infrastructure.dll
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\refint\EnterpriseContextAgent.Infrastructure.dll
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\EnterpriseContextAgent.Infrastructure.pdb
 C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\ref\EnterpriseContextAgent.Infrastructure.dll
-C:\Project\DocumentIngestionService\src\EnterpriseContextAgent.Infrastructure\obj\Debug\net8.0\EnterpriseContextAgent.Infrastructure.sourcelink.json
